@@ -1,0 +1,6 @@
+generic_product_id,category_id,product_name,product_code,description,specifications,unit_of_measurement,is_active,created_at,updated_at
+,0da42a6f-2ab8-447c-b480-d014fcee4eba,AROMA DIFFUSER,AROMA-DIFF-001,Aroma diffuser for guest rooms,,pcs,TRUE,,
+,0da42a6f-2ab8-447c-b480-d014fcee4eba,CAVIAR TOOL BOX,CAVIAR-TOOL,Caviar service tool box,,pcs,TRUE,,
+,0da42a6f-2ab8-447c-b480-d014fcee4eba,FOAM KIT,FOAM-KIT-001,Foam kit for food service,,pcs,TRUE,,
+,0da42a6f-2ab8-447c-b480-d014fcee4eba,TEPPAN,TEPPAN-001,Teppan grill equipment,,pcs,TRUE,,
+,0da42a6f-2ab8-447c-b480-d014fcee4eba,TURNING KIT,TURN-KIT-001,Turning kit for food prep,,pcs,TRUE,,

@@ -1,0 +1,48 @@
+generic_product_id,category_id,product_name,product_code,description,specifications,unit_of_measurement,is_active,created_at,updated_at
+,d71c454d-bee2-4647-974d-865311711c71,AROMA DIFFUSER,AROMA-DIFF-001,Aroma diffuser for ambiance,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,CAVIAR TOOL BOX,CAVIAR-TOOL,Caviar service tool box,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,FOAM KIT,FOAM-KIT-001,Foam kit for food presentation,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,TEPPAN,TEPPAN-GRILL,Teppan grill equipment,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,TURNING KIT,TURN-KIT-001,Food turning kit,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,CUTTING BOARD,CUT-BOARD,Professional cutting board,,pcs,TRUE,,
+,d71c454d-bee2-4647-974d-865311711c71,FRYING PAN,FRY-PAN,Commercial frying pan,,pcs,TRUE,,
+,af382d3f-02ab-4d84-8a5a-2ca1b92fe83e,BED SHEET,BED-SHEET-KG,King size bed sheet,,pcs,TRUE,,
+,af382d3f-02ab-4d84-8a5a-2ca1b92fe83e,PILLOW CASE,PILLOW-CASE,Standard pillow case,,pcs,TRUE,,
+,af382d3f-02ab-4d84-8a5a-2ca1b92fe83e,BATH TOWEL,TOWEL-BATH,Bath towel 70x140cm,,pcs,TRUE,,
+,af382d3f-02ab-4d84-8a5a-2ca1b92fe83e,HAND TOWEL,TOWEL-HAND,Hand towel 50x90cm,,pcs,TRUE,,
+,ddefdd3c-0e05-4f64-be81-70d4adf27aaf,DESK CHAIR,CHAIR-DESK,Office desk chair,,pcs,TRUE,,
+,ddefdd3c-0e05-4f64-be81-70d4adf27aaf,COFFEE TABLE,TABLE-COFFEE,Living room coffee table,,pcs,TRUE,,
+,ddefdd3c-0e05-4f64-be81-70d4adf27aaf,BED FRAME,BED-KING,King size bed frame,,pcs,TRUE,,
+,1467fb39-0163-4324-aad5-56b476c8c313,SOAP DISPENSER,SOAP-DISP,Wall mounted soap dispenser,,pcs,TRUE,,
+,1467fb39-0163-4324-aad5-56b476c8c313,SHOWER HEAD,SHOWER-HD,Rain shower head,,pcs,TRUE,,
+,1467fb39-0163-4324-aad5-56b476c8c313,TOILET PAPER HOLDER,TP-HOLDER,Chrome toilet paper holder,,pcs,TRUE,,
+,774efd7a-f774-4d13-92ee-2ba127ecb030,TRASH BIN,TRASH-BIN-30L,Small trash bin 30L,,pcs,TRUE,,
+,774efd7a-f774-4d13-92ee-2ba127ecb030,TRASH BIN,TRASH-BIN-60L,Medium trash bin 60L,,pcs,TRUE,,
+,774efd7a-f774-4d13-92ee-2ba127ecb030,TRASH BIN,TRASH-BIN-120L,Large trash bin 120L,,pcs,TRUE,,
+,f9a33cbd-b07f-42dc-8a7f-ee527e4ef8f0,MOP,MOP-WET,Wet mop with bucket,,pcs,TRUE,,
+,f9a33cbd-b07f-42dc-8a7f-ee527e4ef8f0,VACUUM CLEANER,VAC-CLEAN,Commercial vacuum cleaner,,pcs,TRUE,,
+,f9a33cbd-b07f-42dc-8a7f-ee527e4ef8f0,CLEANING CART,CART-CLEAN,Housekeeping cleaning cart,,pcs,TRUE,,
+,088fecb5-f52d-4145-ae40-0ed039d87bd8,DINNER PLATE,PLATE-DIN,10 inch dinner plate,,pcs,TRUE,,
+,088fecb5-f52d-4145-ae40-0ed039d87bd8,WINE GLASS,GLASS-WINE,Red wine glass 350ml,,pcs,TRUE,,
+,088fecb5-f52d-4145-ae40-0ed039d87bd8,CUTLERY SET,CUTLERY-SET,Fork knife spoon set,,set,TRUE,,
+,c88ba4d5-da18-4226-a7c3-940d876c75c2,ROOM SLIPPERS,SLIPPER-RM,Disposable room slippers,,pair,TRUE,,
+,c88ba4d5-da18-4226-a7c3-940d876c75c2,DENTAL KIT,DENTAL-KIT,Toothbrush and toothpaste kit,,set,TRUE,,
+,c88ba4d5-da18-4226-a7c3-940d876c75c2,SHAMPOO BOTTLE,SHAMPOO-50ML,Guest shampoo 50ml,,pcs,TRUE,,
+,aaca7d12-9f17-4117-b39f-6c7e2ce30517,TELEVISION,TV-LED-43,43 inch LED television,,pcs,TRUE,,
+,aaca7d12-9f17-4117-b39f-6c7e2ce30517,TELEPHONE,PHONE-RM,Room telephone,,pcs,TRUE,,
+,aaca7d12-9f17-4117-b39f-6c7e2ce30517,SAFE BOX,SAFE-DIGITAL,Digital safe box,,pcs,TRUE,,
+,f9a9ebda-ccb9-4c1b-8738-ee872d2f9afb,TABLE LAMP,LAMP-TABLE,Bedside table lamp,,pcs,TRUE,,
+,f9a9ebda-ccb9-4c1b-8738-ee872d2f9afb,CEILING LIGHT,LIGHT-CEIL,Ceiling light fixture,,pcs,TRUE,,
+,f9a9ebda-ccb9-4c1b-8738-ee872d2f9afb,LED BULB,BULB-LED-9W,9W LED bulb,,pcs,TRUE,,
+
+# CATEGORY ID REFERENCE:
+# d71c454d-bee2-4647-974d-865311711c71 = Kitchen Equipment
+# af382d3f-02ab-4d84-8a5a-2ca1b92fe83e = Linen & Textiles
+# ddefdd3c-0e05-4f64-be81-70d4adf27aaf = Furniture
+# 1467fb39-0163-4324-aad5-56b476c8c313 = Bathroom Amenities
+# 774efd7a-f774-4d13-92ee-2ba127ecb030 = Waste Management
+# f9a33cbd-b07f-42dc-8a7f-ee527e4ef8f0 = Cleaning Supplies
+# 088fecb5-f52d-4145-ae40-0ed039d87bd8 = Tableware & Glassware
+# c88ba4d5-da18-4226-a7c3-940d876c75c2 = Guest Room Supplies
+# aaca7d12-9f17-4117-b39f-6c7e2ce30517 = Electronic Equipment
+# f9a9ebda-ccb9-4c1b-8738-ee872d2f9afb = Lighting
